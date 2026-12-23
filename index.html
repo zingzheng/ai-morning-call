@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 晨间来电 · ai-morning-call</title>
+<meta name="description" content="每天早上十点，AI、科技与 GitHub 的有趣热点，轻轻叫醒你。">
+<style>
+  :root{
+    --bg:#fdf8f2; --card:#fffdf9; --ink:#2b2118; --muted:#8a7663;
+    --accent:#e2603f; --accent-soft:#fbe9df; --line:#efe2d2;
+    --serif:"Noto Serif SC","Songti SC","STSong",serif;
+    --sans:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{--bg:#171310;--card:#211a15;--ink:#f2e7da;--muted:#b39d86;
+      --accent:#ff8a5f;--accent-soft:#3a2418;--line:#372a20;}
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.65}
+  .dawn{height:6px;background:linear-gradient(90deg,#2b3a67,#e2603f 55%,#f5b45a)}
+  header{max-width:760px;margin:0 auto;padding:44px 20px 8px;text-align:center}
+  .kicker{letter-spacing:.35em;font-size:12px;color:var(--accent);text-transform:uppercase}
+  h1{font-family:var(--serif);font-size:40px;margin:10px 0 6px;font-weight:700}
+  .sub{color:var(--muted);font-size:15px}
+  .search{max-width:760px;margin:22px auto 0;padding:0 20px}
+  .search input{width:100%;padding:12px 16px;border:1px solid var(--line);border-radius:999px;
+    background:var(--card);color:var(--ink);font-size:15px;outline:none}
+  .search input:focus{border-color:var(--accent)}
+  main{max-width:760px;margin:0 auto;padding:10px 20px 60px}
+  .issue{margin-top:38px}
+  .issue-head{border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:6px}
+  .date{color:var(--accent);font-size:13px;letter-spacing:.2em}
+  .theme{font-family:var(--serif);font-size:26px;margin:4px 0 2px}
+  .intro{color:var(--muted);font-size:14.5px}
+  h2{font-family:var(--serif);font-size:19px;margin:26px 0 10px}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:16px 18px;margin:10px 0;box-shadow:0 1px 3px rgba(90,55,20,.05)}
+  .item a.title{color:var(--ink);text-decoration:none;font-weight:650;font-size:16.5px}
+  .item a.title:hover{color:var(--accent)}
+  .summary{margin:6px 0 8px;font-size:14.5px}
+  .meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:12px;color:var(--muted)}
+  .tag{background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:1px 9px}
+  .src{margin-left:auto}
+  .src a{color:var(--muted)}
+  .empty{text-align:center;color:var(--muted);padding:50px 0;font-family:var(--serif)}
+  footer{max-width:760px;margin:0 auto;padding:0 20px 44px;text-align:center;
+    color:var(--muted);font-size:13px;font-family:var(--serif)}
+</style>
+</head>
+<body>
+<div class="dawn"></div>
+<header>
+  <div class="kicker">ai · morning · call</div>
+  <h1>AI 晨间来电</h1>
+  <div class="sub">每天早上十点，把 AI、科技与 GitHub 的有趣事，轻轻叫醒你。</div>
+</header>
+<div class="search"><input id="q" type="search" placeholder="搜一搜往期：芯片、Agent、星星……"></div>
+<main id="app"><div class="empty">正在接通清晨的信号……</div></main>
+<footer>愿每个清晨，都有值得醒来的消息。✨</footer>
+<script>
+const SECTION = {hot:"🔥 今日热点", github:"🐙 GitHub 好玩的"};
+let ISSUES = [];
+const esc = s => (s||"").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function itemHTML(it){
+  const tags = (it.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join("");
+  const src = it.url ? `<span class="src"><a href="${esc(it.url)}" target="_blank" rel="noopener">原文 ↗</a></span>` : "";
+  return `<article class="item">
+    <a class="title" href="${esc(it.url||"#")}" target="_blank" rel="noopener">${esc(it.title)}</a>
+    <p class="summary">${esc(it.summary)}</p>
+    <div class="meta">${tags}${src}</div>
+  </article>`;
+}
+function render(q){
+  q = (q||"").trim().toLowerCase();
+  const app = document.getElementById("app");
+  let html = "";
+  for(const issue of ISSUES){
+    const items = (issue.items||[]).filter(it => SECTION[it.section]);
+    const shown = q ? items.filter(it =>
+      (it.title+" "+it.summary+" "+(it.tags||[]).join(" ")).toLowerCase().includes(q)) : items;
+    if(q && !shown.length) continue;
+    html += `<section class="issue"><div class="issue-head">
+      <div class="date">${esc(issue.date)}</div>
+      <div class="theme">${esc(issue.theme)}</div>
+      <div class="intro">${esc(issue.intro)}</div></div>`;
+    for(const sec of ["hot","github"]){
+      const group = shown.filter(it=>it.section===sec);
+      if(!group.length) continue;
+      html += `<h2>${SECTION[sec]}</h2>` + group.map(itemHTML).join("");
+    }
+    html += `</section>`;
+  }
+  app.innerHTML = html || `<div class="empty">没有找到这一通来电，换个词试试。</div>`;
+}
+fetch("data.json").then(r=>r.json()).then(d=>{ ISSUES = d.issues||[]; render(""); })
+  .catch(()=>{ document.getElementById("app").innerHTML =
+    `<div class="empty">信号不太好，刷新一下试试。</div>`; });
+document.getElementById("q").addEventListener("input", e=>render(e.target.value));
+</script>
+</body>
+</html>
