@@ -27,6 +27,13 @@
   .search input{width:100%;padding:12px 16px;border:1px solid var(--line);border-radius:999px;
     background:var(--card);color:var(--ink);font-size:15px;outline:none}
   .search input:focus{border-color:var(--accent)}
+  .archive{max-width:760px;margin:16px auto 0;padding:0 20px;display:flex;gap:8px;
+    flex-wrap:wrap;align-items:center;justify-content:center}
+  .archive .label{color:var(--muted);font-size:13px;letter-spacing:.15em;margin-right:2px}
+  .archive button{border:1px solid var(--line);background:var(--card);color:var(--muted);
+    border-radius:999px;padding:6px 14px;font-size:13.5px;cursor:pointer;font-family:var(--sans)}
+  .archive button:hover{border-color:var(--accent);color:var(--accent)}
+  .archive button.active{background:var(--accent);border-color:var(--accent);color:#fff}
   main{max-width:760px;margin:0 auto;padding:10px 20px 60px}
   .issue{margin-top:38px}
   .issue-head{border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:6px}
@@ -56,11 +63,13 @@
   <div class="sub">每天早上十点，把 AI、科技与 GitHub 的有趣事，轻轻叫醒你。</div>
 </header>
 <div class="search"><input id="q" type="search" placeholder="搜一搜往期：芯片、Agent、星星……"></div>
+<nav class="archive" id="archive" aria-label="往期档案"></nav>
 <main id="app"><div class="empty">正在接通清晨的信号……</div></main>
 <footer>愿每个清晨，都有值得醒来的消息。✨</footer>
 <script>
 const SECTION = {hot:"🔥 今日热点", github:"🐙 GitHub 好玩的"};
 let ISSUES = [];
+let selectedDate = "";
 const esc = s => (s||"").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 function itemHTML(it){
   const tags = (it.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join("");
@@ -71,11 +80,27 @@ function itemHTML(it){
     <div class="meta">${tags}${src}</div>
   </article>`;
 }
+function renderArchive(){
+  const nav = document.getElementById("archive");
+  if(ISSUES.length < 2){ nav.innerHTML = ""; return; }
+  nav.innerHTML = `<span class="label">往期档案</span>` + ISSUES.map((issue,i)=>
+    `<button type="button" data-date="${esc(issue.date)}" title="${esc(issue.theme)}"
+      class="${issue.date===selectedDate ? "active" : ""}">${i===0 ? "最新 · " : ""}${esc(issue.date.slice(5))}</button>`
+  ).join("");
+  nav.querySelectorAll("button").forEach(btn=>btn.addEventListener("click",()=>{
+    selectedDate = btn.dataset.date;
+    document.getElementById("q").value = "";
+    history.replaceState(null,"","#"+selectedDate);
+    renderArchive(); render("");
+    window.scrollTo({top:0,behavior:"smooth"});
+  }));
+}
 function render(q){
   q = (q||"").trim().toLowerCase();
   const app = document.getElementById("app");
   let html = "";
-  for(const issue of ISSUES){
+  const issuesToShow = q ? ISSUES : ISSUES.filter(issue=>issue.date===selectedDate);
+  for(const issue of issuesToShow){
     const items = (issue.items||[]).filter(it => SECTION[it.section]);
     const shown = q ? items.filter(it =>
       (it.title+" "+it.summary+" "+(it.tags||[]).join(" ")).toLowerCase().includes(q)) : items;
@@ -93,10 +118,23 @@ function render(q){
   }
   app.innerHTML = html || `<div class="empty">没有找到这一通来电，换个词试试。</div>`;
 }
-fetch("data.json").then(r=>r.json()).then(d=>{ ISSUES = d.issues||[]; render(""); })
+fetch("data.json").then(r=>r.json()).then(d=>{
+    ISSUES = d.issues||[];
+    const fromHash = location.hash.slice(1);
+    selectedDate = ISSUES.some(i=>i.date===fromHash) ? fromHash : (ISSUES[0]||{}).date || "";
+    renderArchive(); render("");
+  })
   .catch(()=>{ document.getElementById("app").innerHTML =
     `<div class="empty">信号不太好，刷新一下试试。</div>`; });
 document.getElementById("q").addEventListener("input", e=>render(e.target.value));
+window.addEventListener("hashchange",()=>{
+  const fromHash = location.hash.slice(1);
+  if(ISSUES.some(i=>i.date===fromHash)){
+    selectedDate = fromHash;
+    document.getElementById("q").value = "";
+    renderArchive(); render("");
+  }
+});
 </script>
 </body>
 </html>
