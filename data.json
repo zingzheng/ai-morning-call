@@ -1,6 +1,89 @@
 {
  "issues": [
   {
+   "date": "2026-12-24",
+   "theme": "洗碗的机器人、两周的游戏，和隔墙的 WiFi",
+   "intro": "平安夜的科技圈没放假：机器人集体练洗碗，模型两周搓出两款游戏，WiFi 还学会了隔墙看人。练造型靠一遍遍 reps，机器人也一样，只是它们五分钟集体升级一次。",
+   "items": [
+    {
+     "section": "hot",
+     "title": "400 台机器人 24 小时练洗碗，每 5 分钟集体升级",
+     "summary": "Figure AI 公开 The Loop：400 台 Figure 03 在同一厨房里不间断练洗碗，真实失败轨迹每 5 分钟微调模型并全量同步。内部还诚实评估 Helix 3 是“两岁认知配成人躯体”。天赋不重要，reps 和复盘才重要，只是它们复盘得有点快。",
+     "url": "https://signal.aihes.dev/news/2026-12-24/",
+     "tags": [
+      "机器人",
+      "具身智能"
+     ]
+    },
+    {
+     "section": "hot",
+     "title": "GPT-Ada 两周交出两款可下载游戏",
+     "summary": "OpenAI 说 GPT-Ada 两周做出 CRITTERZ 与 Bite Size Town 两款可直接下载的研究预览游戏，前者把动画电影素材变成可玩小岛，后者用 Unreal Engine 5.9 从零搭建；Voyager 也向工作室开放首轮登记。重点不是模型更强，而是原型成本低到电影和游戏能并行迭代。",
+     "url": "https://aitimeline.news/en/Daily/2026-12-24-X%E6%97%A5%E6%8A%A5/",
+     "tags": [
+      "OpenAI",
+      "游戏",
+      "demo"
+     ]
+    },
+    {
+     "section": "hot",
+     "title": "Claude Code 作者晒工作流：95% 工作交给云端并行",
+     "summary": "Claude Code 创始人 Boris Cherny 发 12 条长帖，讲 Projects 协调多个云端会话、auto mode 用分类器拦不可逆操作、定时任务和把代码审查搬进 CI。金句不在技巧新，而在把“给上下文、让它跑、让它先自验”变成了可复制的配置。",
+     "url": "https://aitimeline.news/en/Daily/2026-12-24-X%E6%97%A5%E6%8A%A5/",
+     "tags": [
+      "Claude Code",
+      "Agent",
+      "工作流"
+     ]
+    },
+    {
+     "section": "hot",
+     "title": "99 美元 Violet Phone：操作系统可以 vibe-coding",
+     "summary": "99 美元的 Violet Phone 主打“可 Vibe-Coding 的操作系统”，把改系统这件事从刷机极客的地下室搬到普通人手边。便宜、好玩、可能翻车——但这种把手机当玩具重新发明的劲儿，正是科技圈最可爱的部分。",
+     "url": "https://signal.aihes.dev/news/2026-12-24/",
+     "tags": [
+      "硬件",
+      "手机",
+      "vibe coding"
+     ]
+    },
+    {
+     "section": "github",
+     "title": "kalil0321 / reverse-api-engineer",
+     "summary": "约 8,673 星，今日约 +2,748：浏览器抓 HAR 流量，模型直接生成 11 种语言的类型化 API 客户端，兼容 Claude Code、Codex、Cursor。适合内部工具和迁移，不是绕过站点规则的许可证。",
+     "url": "https://github.com/kalil0321/reverse-api-engineer",
+     "tags": [
+      "Agent",
+      "API",
+      "工具"
+     ]
+    },
+    {
+     "section": "github",
+     "title": "ruvnet / RuView",
+     "summary": "约 110,080 星：用普通 WiFi 信号做无摄像头空间感知、姿态估计与呼吸心率监测，ESP32 节点低至约 9 美元。隔墙“看”人听起来像魔法，工程边界和隐私合规却得认真掂量。",
+     "url": "https://github.com/ruvnet/RuView",
+     "tags": [
+      "WiFi",
+      "感知",
+      "硬件"
+     ]
+    },
+    {
+     "section": "github",
+     "title": "nextlevelbuilder / ui-ux-pro-max-skill",
+     "summary": "约 168,594 星，今日约 +1,255：给编程 Agent 的设计智能技能，用 194 类行业推理规则和风格库，专治千篇一律的“AI 塑料感 UI”。",
+     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+     "tags": [
+      "设计",
+      "Agent技能",
+      "UI"
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-23",
    "intro": "这一期有点拧巴，也有点可爱：一边给 Agent 系缰绳，一边让它上屏幕、造芯片；人类的手边，还多长了一根拇指。两分钟，陪你把今天看完。",
    "items": [
