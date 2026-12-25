@@ -1,6 +1,90 @@
 {
  "issues": [
   {
+   "date": "2026-12-25",
+   "theme": "圣诞礼物是开源的，和一只会走路的恐龙",
+   "intro": "平安夜大家不送袜子、送源码：Alma 全端 MIT 开源，国产模型三连发，18M 的小脑瓜机器人学会拧魔方，还有一只 Chrome 小恐龙长出腿走下了屏幕。模型会过时，管 agent 的那一层正在变成新战场。",
+   "items": [
+    {
+     "section": "hot",
+     "title": "Alma 全端开源：桌面、手机、服务端，MIT 一次全放",
+     "summary": "独立开发者 yetone 把本地优先的 Agent 工作台 Alma 全端开源：桌面 Go、iOS Swift、Android Kotlin、服务端和加密中继同仓，MIT 协议。它把 Claude Code、Codex 等会话排成聊天列表，标出「谁在等你回话」，手机上就能遥控。模型会过时，管 agent 的那一层正在变成新战场。",
+     "url": "https://github.com/yetone/alma",
+     "tags": [
+      "Agent",
+      "开源",
+      "圣诞礼物"
+     ]
+    },
+    {
+     "section": "hot",
+     "title": "平安夜国产开源三连：Hy4.1 Flash 控电脑，Agent-Venus 单卡可跑",
+     "summary": "腾讯混元开源 Hy4.1 Flash：220B 总参、只激活 12B，1M 上下文，官方称 OSWorld 2.1 控电脑 74.9%，API 定价 $0.07/M 输入；蚂蚁 inclusionAI 同日放出 Agent-Venus-35B/A3B，Apache 2.0、单卡可跑。便宜、能干活、能自托管，开源模型的性价比还在往下探。",
+     "url": "https://xnews.0xenzyme.dev/Chinese-Topics/2026-12-25-cn-topic-brief/",
+     "tags": [
+      "开源模型",
+      "腾讯混元",
+      "蚂蚁"
+     ]
+    },
+    {
+     "section": "hot",
+     "title": "18M 参数机器人拧魔方，24 小时内被复现党拆台",
+     "summary": "浙大 RoboParty Lab 的 INTACT-Zero 只有 18M 参数，纯仿真训练就驱动真机械臂拔插马克笔、合 AirPods 盒、双臂拧魔方；但发布一天内就有人复现指出：数字真实，配方脆弱，JEPA 的贡献比宣传的窄。小模型、大演示、快复现——这才是具身智能该有的节奏。",
+     "url": "https://xnews.0xenzyme.dev/Chinese-Topics/2026-12-25-cn-topic-brief/",
+     "tags": [
+      "机器人",
+      "Sim2Real",
+      "复现"
+     ]
+    },
+    {
+     "section": "hot",
+     "title": "Chrome 断网小恐龙，长出腿走下屏幕了",
+     "summary": "Google 说 Gemini Helium 用一个周末设计并训练了一只实体 Chrome Dino：画 3D 零件、规划树莓派接线、在 MuJoCo 里训走路策略，人只负责打印和拧螺丝，接口对不上就拍照让模型改图。断网时陪你跳栏的那位，现在能自己溜达了。",
+     "url": "https://cryptobriefing.com/google-gemini-helium-walking-chrome-dino-robot/",
+     "tags": [
+      "Google",
+      "机器人",
+      "demo"
+     ]
+    },
+    {
+     "section": "github",
+     "title": "google-gemini / demolab",
+     "summary": "约 9,438 星，今日 +560：Gemini 团队做 demo 的技能包全公开——深度研究、前端设计、2.5D 视差叙事、研究可视化四个 skill，可装进 Claude Code / Codex / Cursor。官方把「怎么把 demo 做得好看」写成了可复用的手艺。",
+     "url": "https://github.com/google-gemini/demolab",
+     "tags": [
+      "Agent技能",
+      "设计",
+      "Google"
+     ]
+    },
+    {
+     "section": "github",
+     "title": "Thysrael / Horizon",
+     "summary": "约 16,999 星：自建 AI 新闻雷达，RSS/HN/Reddit/X/GitHub 多源抓取，按可自定义的评分量表打分去重，生成中英双语晨报还能推微信。做晨报的工具自己上了 trending，这行卷得很有自知之明。",
+     "url": "https://github.com/Thysrael/Horizon",
+     "tags": [
+      "晨报",
+      "新闻雷达",
+      "开源"
+     ]
+    },
+    {
+     "section": "github",
+     "title": "stablyai / orca",
+     "summary": "约 210,970 星：用自己的订阅跑一整支 agent 舰队，Claude Code、Codex、CodeBuddy 都能接，桌面+手机+远程运行时，并行 worktree 隔离。Alma 和 Orca 同一天在 trending 上相遇——「agent 调度台」这个品类，正式开打。",
+     "url": "https://github.com/stablyai/orca",
+     "tags": [
+      "Agent",
+      "调度台",
+      "开源"
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-24",
    "theme": "洗碗的机器人、两周的游戏，和隔墙的 WiFi",
    "intro": "平安夜的科技圈没放假：机器人集体练洗碗，模型两周搓出两款游戏，WiFi 还学会了隔墙看人。练造型靠一遍遍 reps，机器人也一样，只是它们五分钟集体升级一次。",
