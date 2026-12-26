@@ -1,6 +1,97 @@
 {
  "issues": [
   {
+   "date": "2026-12-26",
+   "theme": "蚊子哼哼也能派活，和一张不用服务器的网",
+   "intro": "圣诞后第一天，科技圈在把入口做轻：豆包输入法气声也能听清，Codex 开始给项目配音，Freenet 1.0 想让应用不用服务器，蚂蚁还悄悄放了个 MIT 开源大模型。不用大声、不用素材库、不用机房——今天的电光，是「轻」。",
+   "items": [
+    {
+     "section": "hot",
+     "title": "豆包输入法超进化：气声、中英混打，工位也能语音 Coding",
+     "summary": "量子位实测新版豆包输入法：几乎不发声的「气声」也能识别，中英夹杂 Skill、Token 不用切键盘，纠正过的词会进个人词库，iOS 还上线免跳转、切窗口不打断。语音输入最大的敌人原来不是识别率，是工位上不敢开口——这下蚊子哼哼也能派活了。",
+     "url": "https://hot.foxnan.com/items/p719w59bdlyqqjbrvm95d8fl7",
+     "tags": [
+      "语音输入",
+      "Vibe Coding",
+      "豆包"
+     ],
+     "score": "5/6 分"
+    },
+    {
+     "section": "hot",
+     "title": "Freenet 1.0 圣诞发布：应用不用服务器，网由用户自己织",
+     "summary": "Freenet 创始人 Ian Clarke 圣诞节宣布 1.0：它想做去中心化的万维网替代品，应用不跑在谁的服务器上，而是由所有节点贡献带宽、存储和算力共同托管，用得越多容量越大。已有一年真实运行、180 多个应用在上面，1.0 承诺接口向后兼容。还实验，但这张网的浪漫很老派：没人能拔插头。",
+     "url": "https://freenet.org/about/news/freenet-1-0/",
+     "tags": [
+      "去中心化",
+      "开源",
+      "HN热议"
+     ],
+     "score": "5/6 分"
+    },
+    {
+     "section": "hot",
+     "title": "ChatGPT 和 Codex 学会配音：描述一句，音效自己长出来",
+     "summary": "OpenAI 给付费版 ChatGPT（Work 高推理）和 Codex 加了声音生成：一句话描述想要的音效、环境声、器乐或旁白及出现时机，它就分层生成高保真立体声，专为游戏、动画、短片。暂不支持带词歌曲、克隆声音和 API。做小游戏再也不用去素材库大海捞一记雷声了。",
+     "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+     "tags": [
+      "OpenAI",
+      "音频生成",
+      "Codex"
+     ],
+     "score": "4/6 分"
+    },
+    {
+     "section": "hot",
+     "title": "蚂蚁悄悄开源 Ling-3.3-flash：560B、MIT、没发公告",
+     "summary": "蚂蚁 inclusionAI 圣诞把 Ling-3.3-flash 权重直接放上 Hugging Face：560B 总参、每 token 只激活 25B，文本/图片/视频多模态，1M 上下文，MIT 协议，模型卡自报 Artificial Analysis 指数 41、比上代跳 11 分。代价也直白：没托管 API，满血跑要 8 张 H200/B200。开源的诚意和门槛，一起写在脸上。",
+     "url": "https://aifrontierpost.com/articles/inclusionai-ling-3-3-flash-open-weights-dec25/",
+     "tags": [
+      "开源模型",
+      "蚂蚁",
+      "MIT"
+     ],
+     "score": "4/6 分"
+    },
+    {
+     "section": "github",
+     "title": "ccch1mneyyy / dsh-Go",
+     "summary": "约 77,606 星，今日约 +2,386：把 DeepSeek Harness、Claude Code、Codex、Antigravity 等一堆 agent 装进口袋，手机本机能跑、也能 SSH 遥控电脑，还有多 agent「蜂巢」任务板。iOS 需自签是门槛，但「口袋调度台」这个方向，热度说明一切。",
+     "url": "https://github.com/ccch1mneyyy/dsh-Go",
+     "tags": [
+      "Agent",
+      "手机",
+      "调度台"
+     ],
+     "score": "5/6 分"
+    },
+    {
+     "section": "github",
+     "title": "pydantic / monty",
+     "summary": "约 10,206 星，今日约 +281：Pydantic 用 Rust 写的 Python 沙箱，专跑 AI 生成的代码，池中取一个沙箱只要不到 1ms，官方对比容器沙箱服务约 1500ms；文件系统、环境变量、网络默认不存在，只能通过你递进去的函数够到宿主。给 agent 系缰绳，原来可以系得这么快。",
+     "url": "https://github.com/pydantic/monty",
+     "tags": [
+      "沙箱",
+      "Rust",
+      "Agent安全"
+     ],
+     "score": "4/6 分"
+    },
+    {
+     "section": "github",
+     "title": "Gamer92000 / echo-dot-assist",
+     "summary": "约 3,758 星：把老款 Echo / Echo Dot 改造成 Home Assistant 本地语音卫星，保留亚马逊的麦克风处理和唤醒词，只把 Alexa 换成本地小守护进程，永不联系亚马逊云。作者丑话说前头：AI 辅助写的、未经审计、解锁可能变砖。抽屉里的旧音箱，听到了第二春的召唤。",
+     "url": "https://github.com/Gamer92000/echo-dot-assist",
+     "tags": [
+      "智能家居",
+      "本地优先",
+      "硬件改造"
+     ],
+     "score": "4/6 分"
+    }
+   ]
+  },
+  {
    "date": "2026-12-25",
    "theme": "圣诞礼物是开源的，和一只会走路的恐龙",
    "intro": "平安夜大家不送袜子、送源码：Alma 全端 MIT 开源，国产模型三连发，18M 的小脑瓜机器人学会拧魔方，还有一只 Chrome 小恐龙长出腿走下了屏幕。模型会过时，管 agent 的那一层正在变成新战场。",
