@@ -1,6 +1,97 @@
 {
  "issues": [
   {
+   "date": "2026-12-27",
+   "theme": "人人都在造，字体开始跑程序",
+   "intro": "周日的科技圈有点魔幻现实：前沿模型平均 11.2 个月后就能装进笔记本，HN 上 955 条评论在吵「人人都在造、没人在用」，DeepSeek 把图片搜索做成了千次 5 元的 API，还有一款字体，靠字形替换规则在浏览器里跑 Lua。今天的电光，是小东西里藏着大野心。",
+   "items": [
+    {
+     "section": "hot",
+     "title": "Epoch 算了一笔账：前沿 AI，11.2 个月后装进笔记本",
+     "summary": "Epoch AI 用能力指数回溯：40B 以下、能在 48GB Mac 上跑的开源模型，平均只比前沿晚 11.2 个月；12 月 18 日的 Muse Glimmer 1.5（30B）已摸到今年 2 月旗舰的水平。更有意思的是分化：写代码只落后 5–7 个月，背事实却落后约 28 个月——本地模型先学会干活，后学会记事。",
+     "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+     "tags": [
+      "开源模型",
+      "本地推理",
+      "Epoch"
+     ],
+     "score": "5/6 分"
+    },
+    {
+     "section": "hot",
+     "title": "HN 1313 分热帖：人人都在造东西，没人在用东西",
+     "summary": "一句吐槽引爆 Hacker News，955 条评论：每天成千上万个不错的项目发布，可潜在用户全在忙着造自己的版本，没人停下来安装试用。评论区把这比作留声机早期人人对着话筒喊「testing 123」——我们还在对新媒介试音的阶段。造得太容易之后，稀缺的是有人真的用。",
+     "url": "https://news.ycombinator.com/item?id=51061881",
+     "tags": [
+      "HN热议",
+      "Agent",
+      "圈内梗"
+     ],
+     "score": "5/6 分"
+    },
+    {
+     "section": "hot",
+     "title": "DeepSeek 搜图 API：圈选截图局部，千次只要 5 元",
+     "summary": "DeepSeek 的 Search API 新增图片搜索：以文搜图、以图搜图，还能用相对坐标只圈选画面一角单独搜，一次最多返回 50 条，与文本搜索同价、每 1000 次成功请求 5 元，空结果不收费。坑也写明了：返回的图片链接只有 7 天有效期，要留图得自己转存。给截图找出处，终于不用求人了。",
+     "url": "https://yunzhi.dev/post/pat11yt0uecoc",
+     "tags": [
+      "DeepSeek",
+      "搜索API",
+      "Computer Use"
+     ],
+     "score": "4/6 分"
+    },
+    {
+     "section": "hot",
+     "title": "Moonotype：一款会跑 Lua 的字体，贪吃蛇都打上了",
+     "summary": "Moonotype 不是字体里藏了个解释器，而是解释器本身由字形替换规则构成——就是把 fi 变成连字的那套机制，在浏览器排版时顺手把 Lua 程序跑了，整页没有 JavaScript。示例里有走迷宫、贪吃蛇、算月相，字体文件 628 KiB。程序员的浪漫，有时候就是把不可能的地方变成运行时。",
+     "url": "https://moonotype.jross.dev/",
+     "tags": [
+      "字体",
+      "Lua",
+      "黑客玩具"
+     ],
+     "score": "3/6 分 · ⚡保送"
+    },
+    {
+     "section": "github",
+     "title": "context-dot-dev / blood-browser",
+     "summary": "约 2,105 星、两天涨出来的新项目：不用 Chromium、从零写的无头浏览器，整个塞进一个 26 MB 文件，HTML、Markdown、截图、Playwright、Puppeteer、Selenium 和 MCP 全包。项目自报爬 933 页只用 29 MB 内存（Chromium 要 1,011 MB），但也明说未经安全审计，别拿它开不信任的页面。",
+     "url": "https://github.com/context-dot-dev/blood-browser",
+     "tags": [
+      "浏览器",
+      "MCP",
+      "抓取"
+     ],
+     "score": "5/6 分"
+    },
+    {
+     "section": "github",
+     "title": "NVlabs / nanolize（nano-code2video）",
+     "summary": "NVIDIA 把「AI 拍电影」换了个做法：不生成像素，让 coding agent 写 Blender 代码搭场景、运镜、配音，再渲染成片，产物是可改的工程而不是死视频。40 秒的 4K 拉力赛展示片用了 515 个 agent、跑了 33 小时、模型账单 4,518.60 美元；但单 agent 的 skill 部分今天就能拷走试。",
+     "url": "https://github.com/NVlabs/nanolize",
+     "tags": [
+      "NVIDIA",
+      "Blender",
+      "Agent"
+     ],
+     "score": "5/6 分"
+    },
+    {
+     "section": "github",
+     "title": "thesysdev / openui",
+     "summary": "约 26,850 星：给生成式 UI 立的开放标准，核心是一种为流式输出设计的紧凑语言 OpenUI Lang，官方基准称比等价 JSON 少用多达 67% 的 token，React、Vue、Svelte、SwiftUI 都能渲染。聊天框里长出真界面，正在从 demo 变成基础设施。",
+     "url": "https://github.com/thesysdev/openui",
+     "tags": [
+      "生成式UI",
+      "标准",
+      "前端"
+     ],
+     "score": "4/6 分"
+    }
+   ]
+  },
+  {
    "date": "2026-12-26",
    "theme": "蚊子哼哼也能派活，和一张不用服务器的网",
    "intro": "圣诞后第一天，科技圈在把入口做轻：豆包输入法气声也能听清，Codex 开始给项目配音，Freenet 1.0 想让应用不用服务器，蚂蚁还悄悄放了个 MIT 开源大模型。不用大声、不用素材库、不用机房——今天的电光，是「轻」。",
