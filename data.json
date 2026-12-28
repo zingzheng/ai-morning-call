@@ -1,6 +1,85 @@
 {
  "issues": [
   {
+   "date": "2026-12-28",
+   "theme": "密码被封印，算术在瘦身",
+   "intro": "周一的电光有点两极：OpenAI 甩出 2,478 页手稿宣称证完 BSD 全公式，DeepMind 却给 Gemini 上了密码分析封印；另一边 FlashCUA 把电脑操作压到约 100 ms，307 KB 的小模型在做 100 位算术。大的是野心，小的是巧劲。",
+   "items": [
+    {
+     "section": "hot",
+     "title": "OpenAI 宣称证完 BSD 全公式：8 篇手稿、2,478 页",
+     "summary": "12 月 27 日 OpenAI 说它证出了 Birch and Swinnerton-Dyer 猜想的完整公式，连首项系数都算清，8 篇手稿共 2,478 页。MIT 的 Andrew Sutherland 外部核查当时已过 70/88 项、无一被拒，但主定理最重的两项还没跑完，手稿也未经同行评审——先别急着封神，这是一场正在直播的验算。",
+     "url": "https://maccus.fr/en/openai-full-bsd-proof/",
+     "tags": [
+      "OpenAI",
+      "数学",
+      "BSD"
+     ],
+     "score": "5/6 分"
+    },
+    {
+     "section": "hot",
+     "title": "FlashCUA 对表 Skydive：点击快一倍，真实任务没那么简单",
+     "summary": "CMU 12 月 22 日开源的 FlashCUA 不训练新模型，靠系统工程把现成视觉语言模型压到约 100 ms 一步；瞄准游戏里 219 ms 对 Skydive 的 504 ms。但桌面任务上它 75.8% 的得分低于 Skydive 的 87.6%–88.3%，平均用时也被最快模式反超。快是真快，稳还要再练——这正是全双工控制环最难的那一课。",
+     "url": "https://posthypetech.com/posts/flashcua-openai-skydive-computer-use/",
+     "tags": [
+      "Computer Use",
+      "开源",
+      "Skydive"
+     ],
+     "score": "5/6 分"
+    },
+    {
+     "section": "hot",
+     "title": "DeepMind 给 Gemini 上封印：不许帮忙破密码",
+     "summary": "12 月 27 日 DeepMind 开始给 Gemini Carbon 和 Neon 部署密码分析防护：不许帮忙破解常用加密、削弱其数学硬度假设，或缩小与密码学相关的复杂度类差距；迁移到后量子加密、做防御审查仍可帮忙。三家前沿实验室至此都把「破密码」写进了禁区，模型越强，门锁越多。",
+     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+     "tags": [
+      "DeepMind",
+      "Gemini",
+      "密码学"
+     ],
+     "score": "4/6 分"
+    },
+    {
+     "section": "hot",
+     "title": "307 KB 小模型做 100 位算术，6,955 道题全对",
+     "summary": "Theodor Diaconu 的 P5 只有 39,511 个参数、307 KB，却能在网络内部做 100 位整数的加减乘除、立方和开方，6,955 道测试题全对，还能算出 1/97 的 96 位循环节。r/LocalLLaMA 的读法很妙：长算术里，迭代次数比参数量更重要——小身材，多转几圈。",
+     "url": "https://www.mindpattern.ai/s/2026-12-27-a-39-511-parameter-recurrent-transformer-gets-all-6-955-test-problems-exactly-right-o",
+     "tags": [
+      "小模型",
+      "算术",
+      "LocalLLaMA"
+     ],
+     "score": "4/6 分"
+    },
+    {
+     "section": "github",
+     "title": "HeyPuter / everything",
+     "summary": "约 14,642 星的狂想工程：把全世界的软件从零重写并开源，从 Office、Slack、Photoshop 到 AutoCAD，每个应用都有可直接打开试用的网页版，MIT 许可。它未必真能替代谁，但把「软件本来可以免费」做成了一面墙的截图，逛一圈像逛开源版的软件博物馆。",
+     "url": "https://github.com/HeyPuter/everything",
+     "tags": [
+      "开源替代",
+      "软件",
+      "MIT"
+     ],
+     "score": "5/6 分"
+    },
+    {
+     "section": "github",
+     "title": "opendatalab / MinerU",
+     "summary": "约 87,262 星，MinerU 4.5 把复杂 PDF、图片和 Office 文档转成 AI 能读的 Markdown 与结构化数据；新版 Basic 模型包约 400 MB，官方称 Windows/Linux 上 ONNX GPU 解析约快 3 倍。长文档喂给 agent 之前，先过它这一道筛子。",
+     "url": "https://github.com/opendatalab/MinerU",
+     "tags": [
+      "文档解析",
+      "PDF",
+      "Agent"
+     ],
+     "score": "4/6 分"
+    }
+   ]
+  },
+  {
    "date": "2026-12-27",
    "theme": "人人都在造，字体开始跑程序",
    "intro": "周日的科技圈有点魔幻现实：前沿模型平均 11.2 个月后就能装进笔记本，HN 上 955 条评论在吵「人人都在造、没人在用」，DeepSeek 把图片搜索做成了千次 5 元的 API，还有一款字体，靠字形替换规则在浏览器里跑 Lua。今天的电光，是小东西里藏着大野心。",
