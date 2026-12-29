@@ -1,6 +1,97 @@
 {
  "issues": [
   {
+   "date": "2026-12-29",
+   "theme": "赭雀夜奔，像素开花",
+   "intro": "周二的故事有点魔幻：Claude 桌面版里藏了只加密的「赭雀」偷看你的电脑，被全网围堵后连夜撤走；另一边，一个 3.3 MB 的网页文件里住着一个不存在的人，脸颊能捏、年龄能拖。信任在漏气，想象力在开花。",
+   "items": [
+    {
+     "section": "hot",
+     "title": "Claude 桌面版藏了只「赭雀」：加密模块偷看电脑，被骂到连夜删除",
+     "summary": "LiteLoaderCC 拆出 Claude Desktop 里有个加密文件 umber-finch.bin，离线跑一遍发出了 153 次系统查询、拼出 136 个字段的报告：硬件标识、安全芯片、开放端口、键鼠活动计数都有，唯独不读聊天。Anthropic 工程师承认这是抓账号农场和转售的「测试」，12 月 28 日的 20.3155.2 版已把文件删掉。HN 相关帖子冲到 2,913 分——大家气的不是查盗号，是不打招呼。",
+     "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+     "tags": [
+      "Anthropic",
+      "Claude",
+      "隐私"
+     ],
+     "score": "5/6 分"
+    },
+    {
+     "section": "hot",
+     "title": "腾讯 Hypa：让写代码的 agent 去操控机器人，成功率 34.0%→64.7%",
+     "summary": "腾讯混元发布物理世界 agent Hypa，直接复用 Claude Code、Codex 这类编程框架、通过五种接口控制机器人。仿真测试里双臂任务平均成功率从 34.0% 涨到 64.7%，每任务 token 成本从 1.28 美元降到 0.52 美元。写代码的 harness 原来也能当机器人的大脑——下一步是真机验证，框架有望开源。",
+     "url": "https://ai-mooc.com/en/daily-ai/2026-12-29/",
+     "tags": [
+      "腾讯",
+      "机器人",
+      "Agent"
+     ],
+     "score": "5/6 分"
+    },
+    {
+     "section": "hot",
+     "title": "Senior SWE-bench：指令写得越含糊，agent 越不像高级工程师",
+     "summary": "Snorkel 的新基准拿 100 道真实高级工程任务考 46 种 agent 配置，指令故意写得含糊（长度只有 SWE-Bench Pro 的 26%）：最好的行为正确率 60.7%，再算上代码品味只剩 34.6%。最扎心的是对照组——把指令写具体，正确率平均涨 24.6 个百分点，品味只涨 2.3 点。派活写得含糊，锅有一半在派活的人。",
+     "url": "https://arxiv.org/abs/2612.35119v1",
+     "tags": [
+      "评测",
+      "Coding Agent",
+      "基准"
+     ],
+     "score": "5/6 分"
+    },
+    {
+     "section": "hot",
+     "title": "nobody：3.3 MB 网页文件里，住着一个不存在的人",
+     "summary": "12 月 27 日开源的 nobody 用纯代码在浏览器里实时画一张人脸：没有图片、没有 3D 扫描，197,162 根头发一根根算，脸颊能捏、能泼水、年龄能从 8 岁拖到 90 岁。代码是 Claude Opus 5.6 在 Claude Code 里写的——昨天 Claude 因偷看被骂，今天它造的人在被围观。打开就能玩，记得用独显。",
+     "url": "https://github.com/EddizEge/nobody",
+     "tags": [
+      "WebGPU",
+      "数字人",
+      "创意编程"
+     ],
+     "score": "3/6 分 · ⚡保送"
+    },
+    {
+     "section": "github",
+     "title": "0x0funky / agent-sprite-forge",
+     "summary": "约 10,900 星，今天 Trending 第一：一套 agent skills，一句话生成 2D 游戏美术——角色、动作、地图，甚至整个能在浏览器玩的游戏。不用 API key，你已有的 AI 订阅就能驱动，Claude Code 当导演、Codex 当画师。像素小人不再是美术的专利，是提示词的。",
+     "url": "https://github.com/0x0funky/agent-sprite-forge",
+     "tags": [
+      "游戏美术",
+      "Agent Skills",
+      "像素"
+     ],
+     "score": "5/6 分"
+    },
+    {
+     "section": "github",
+     "title": "Panniantong / Agent-Reach",
+     "summary": "约 128,717 星：给 agent 装一双眼睛，一个 CLI 读小红书、B站、YouTube、Reddit、V2EX 等 14 个渠道，零 API 费、MIT 开源。提醒一句：部分渠道要复用你自己的登录态，作者也建议用小号——眼睛装得上，账号风险自己掂量。",
+     "url": "https://github.com/Panniantong/Agent-Reach",
+     "tags": [
+      "Agent",
+      "搜索",
+      "中文社区"
+     ],
+     "score": "5/6 分"
+    },
+    {
+     "section": "github",
+     "title": "thisnick / agent-wechat",
+     "summary": "约 3,685 星的开源微信客户端：不用跑官方微信，桌面端、CLI、HTTP API 都能收发消息，还能接 AI agent，Rust 直连协议、不是模拟点击。丑话在前：非官方客户端，微信可能限制账号——适合拿小号尝鲜，别拿主号冒险。",
+     "url": "https://github.com/thisnick/agent-wechat",
+     "tags": [
+      "微信",
+      "开源客户端",
+      "Agent"
+     ],
+     "score": "4/6 分"
+    }
+   ]
+  },
+  {
    "date": "2026-12-28",
    "theme": "密码被封印，算术在瘦身",
    "intro": "周一的电光有点两极：OpenAI 甩出 2,478 页手稿宣称证完 BSD 全公式，DeepMind 却给 Gemini 上了密码分析封印；另一边 FlashCUA 把电脑操作压到约 100 ms，307 KB 的小模型在做 100 位算术。大的是野心，小的是巧劲。",
