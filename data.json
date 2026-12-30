@@ -1,6 +1,97 @@
 {
  "issues": [
   {
+   "date": "2026-12-30",
+   "theme": "没老板的队伍，会抢话的模型",
+   "intro": "周三有点反直觉：微软让一群 coding agent 撤掉老板，成绩反而更好、账单更便宜；另一边，模型开始一边听你说话一边干活，还有个 254 KB 的小嗓子住进单片机。秩序在松动，声音在变小。",
+   "items": [
+    {
+     "section": "hot",
+     "title": "SMAT：撤掉老板，agent 团队反而更能打",
+     "summary": "微软亚洲研究院与华中科技大学、复旦大学的 SMAT 让每个 coding agent 都能招人、暂停、唤醒或退场，没有中央调度。5 个最难的 ProgramBench 任务上，它 3 小时通过 73.05% 隐藏测试，花费 1,731 美元；固定 32 人队是 64.14%、3,051 美元。预印本还没同行评审、代码也未公开，但结论很扎心：老板有时是瓶颈，不是答案。",
+     "url": "https://kivorent.news/stories/microsoft-smat-self-managing-agent-teams",
+     "tags": [
+      "Agent",
+      "微软",
+      "多智能体"
+     ],
+     "score": "5/6 分"
+    },
+    {
+     "section": "hot",
+     "title": "MiniCPM-o 5.5 开源：边听边看边说，还能调用工具",
+     "summary": "OpenBMB 在 12 月 29 日把 MiniCPM-o 5.5 的权重、代码和部署指南以 Apache-2.0 开源。它是 35B-A3B 混合专家模型，能持续处理实时视频和音频，同时说话、推理、调用工具，不必等你说完才轮到它。量化版约 24.1 GB，门槛不低，但「全双工 agent」第一次能自己下载来验。",
+     "url": "https://github.com/OpenBMB/MiniCPM-o",
+     "tags": [
+      "开源模型",
+      "全双工",
+      "Apache-2.0"
+     ],
+     "score": "5/6 分"
+    },
+    {
+     "section": "hot",
+     "title": "Kanti TTS：254 KB 里住着一个神经网络嗓子",
+     "summary": "Kanti Tiny 把英文神经语音的权重、发音词典、规则和 C99 引擎全塞进 254 KB，Apache-2.0 开源，纯 CPU 离线合成 24 kHz 语音，还能在 ESP32-C3 单片机上跑——只是慢，约 6 秒算力换 1 秒语音。昨天大家在比谁的模型更大，它反手把嗓子做成一张软盘都嫌大。",
+     "url": "https://www.developersdigest.tech/blog/kanti-tts-254kb-cpu-only-open-source-neural-tts-2026",
+     "tags": [
+      "TTS",
+      "端侧",
+      "开源"
+     ],
+     "score": "5/6 分"
+    },
+    {
+     "section": "hot",
+     "title": "Google 圣诞被偷家：Gemini 4 两款模型代码被复制",
+     "summary": "Google 12 月 29 日披露，12 月 24 日至 25 日有人利用员工凭据相关漏洞，进入独立的云端测试环境，复制了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 某些版本的代码。Google 称未发现模型篡改、内部参与，或客户、用户、训练数据被访问；但「代码」到底包不包括权重，公告没说清，这正是评论区盯着不放的地方。",
+     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+     "tags": [
+      "Google",
+      "Gemini",
+      "安全"
+     ],
+     "score": "4/6 分"
+    },
+    {
+     "section": "github",
+     "title": "pbakaus / impeccable",
+     "summary": "约 133,069 星，今天 Trending 靠前：给 coding agent 的设计词表，24 个命令管 polish、bolder、critique、audit，还带 63 条确定性规则专抓 AI 套话式设计——紫蓝渐变、卡片套卡片那种。一行 npx impeccable install 就能装，Apache-2.0。模型负责生成，它负责说「这味儿太 AI 了」。",
+     "url": "https://github.com/pbakaus/impeccable",
+     "tags": [
+      "设计",
+      "Agent Skills",
+      "去套话"
+     ],
+     "score": "5/6 分"
+    },
+    {
+     "section": "github",
+     "title": "shinyobjectz / raea",
+     "summary": "约 7,889 星：Render Anything Engine，让 AI 用 React 和 TypeScript 写视频、动效、3D 和游戏，再用你自己的 GPU 渲染。90 帧的示例在 Apple Silicon 上约 1 秒渲完，agent 还能抽帧自检。提醒：协议是 FSL-1.1-ALv2，不是宽松开源，商用竞争产品要先看清。",
+     "url": "https://github.com/shinyobjectz/raea",
+     "tags": [
+      "视频",
+      "3D",
+      "React"
+     ],
+     "score": "5/6 分"
+    },
+    {
+     "section": "github",
+     "title": "NousResearch / hermes-agent",
+     "summary": "约 277,548 星：Nous Research 的自改进 agent，会记住偏好、搜索旧对话，把复杂任务沉淀成可复用技能，还能派隔离子 agent 并行干活。能跑在笔记本或服务器上、从手机接着聊，模型可换不锁定。个人 agent 的另一条路线：不比谁更聪明，比谁更会长记性。",
+     "url": "https://github.com/NousResearch/hermes-agent",
+     "tags": [
+      "Agent",
+      "记忆",
+      "技能"
+     ],
+     "score": "4/6 分"
+    }
+   ]
+  },
+  {
    "date": "2026-12-29",
    "theme": "赭雀夜奔，像素开花",
    "intro": "周二的故事有点魔幻：Claude 桌面版里藏了只加密的「赭雀」偷看你的电脑，被全网围堵后连夜撤走；另一边，一个 3.3 MB 的网页文件里住着一个不存在的人，脸颊能捏、年龄能拖。信任在漏气，想象力在开花。",
