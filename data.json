@@ -1,6 +1,97 @@
 {
  "issues": [
   {
+   "date": "2026-12-31",
+   "theme": "代码自己长大，世界可以编程",
+   "intro": "2026 的最后一页有点野：有人让 coding agent 不训神经网络、只改代码，写出的分类器反超 AlexNet；字节把世界做成可编程的，阿里一天连发图像与语音，独立浏览器 Ladybird 也登上了 Windows。年终不总结，先看新东西。",
+   "items": [
+    {
+     "section": "hot",
+     "title": "启发式学习：不训神经网络，只让 agent 改代码",
+     "summary": "翁家翌 12 月 24 日的《Beating Neural Nets with Code》这几天被反复讨论，12 月 28 日还补了灵巧手转笔结果。核心是 Heuristic Learning：梯度下降改权重，它直接改策略代码。agent 写的纯代码分类器在 ImageNet 拿到 66.0% Top-1，高于 AlexNet 的 56.5%、接近 ResNet-18 的 69.8%，全程不用神经网络。代码是 AI 最早的形态，没准也是最后的。",
+     "url": "https://icorer.com/icorer_blog/en/posts/ai/beating-neural-nets-with-code/",
+     "tags": [
+      "启发式学习",
+      "Coding Agent",
+      "ImageNet"
+     ],
+     "score": "5/6 分"
+    },
+    {
+     "section": "hot",
+     "title": "阿里一天双发：Qwen-Image-3.5 与 Qwen-Audio-4",
+     "summary": "阿里 12 月 30 日同日发布图像与语音两代模型。Qwen-Image-3.5 最多吃 10 张参考图、支持透明背景，官方称连续编辑 100 轮以上未改区域仍保持一致，1K 输出每张 0.012 美元；Qwen-Audio-4 分 Live、TTS、ASR 三款，TTS 支持 138 种语言和 24 种方言，在 Artificial Analysis 英语语音双榜登顶。都是 API 先行、没有开源权重，别误会成能下载。",
+     "url": "https://www.actuallylearnai.com/newsletter/2026-12-30",
+     "tags": [
+      "Qwen",
+      "图像编辑",
+      "语音"
+     ],
+     "score": "4/6 分"
+    },
+    {
+     "section": "hot",
+     "title": "SeedWorld：字节把世界做成可编程的",
+     "summary": "字节 Seed 12 月 29 日发布 SeedWorld 1.0 Preview，主打 Programmable World Model：空间布局、物体运动、相机视角和事件逻辑都能分别控制，还能冻结时间让相机继续绕、生成同步的环境音与对白。官方称五项公开基准都超过此前最佳，并已拿它当机器人仿真环境训练。泼盆冷水：目前只邀企业伙伴，没有公开 API、权重和价格。",
+     "url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
+     "tags": [
+      "世界模型",
+      "字节",
+      "4D"
+     ],
+     "score": "4/6 分"
+    },
+    {
+     "section": "hot",
+     "title": "Ladybird 登上 Windows：独立浏览器又多一块拼图",
+     "summary": "Ladybird 宣布 alpha 版登陆 Windows，起始版本 2026.53.0，先支持 x64。它是原生构建、与 macOS 和 Linux 同一引擎，用 Direct3D 绘制、GPU 解码视频，网页内容跑在沙箱里。官方提醒这是三平台里最年轻的一版、alpha 不承诺安全性；但一个不靠 Chromium 的浏览器能在主流桌面都跑起来，本身就值得鼓掌。",
+     "url": "https://ladybird.org/posts/windows-alpha/",
+     "tags": [
+      "浏览器",
+      "Ladybird",
+      "Windows"
+     ],
+     "score": "4/6 分"
+    },
+    {
+     "section": "github",
+     "title": "cursor / plugins",
+     "summary": "约 32,775 星，今天 Trending 第一：Cursor 官方插件规范与插件集，每个插件一个目录、一份 plugin.json 清单声明能力，覆盖 Gmail、GitHub、Salesforce、Playwright 等外部系统。看点不在某个插件，而在 agent 操作外部世界的接口开始有官方货架了——能力边界写进清单，比散装脚本好管。",
+     "url": "https://github.com/cursor/plugins",
+     "tags": [
+      "Cursor",
+      "插件",
+      "Agent"
+     ],
+     "score": "4/6 分"
+    },
+    {
+     "section": "github",
+     "title": "mattpocock / skills",
+     "summary": "约 362,464 星，MIT：Matt Pocock 把自己每天用的工程 skills 全公开，主张小而可组合、不接管你的流程。招牌是 grill-me / grill-with-docs——动手前先被 agent 追问对齐，再配一份共享术语表治话痨。昨天它输在配额，今天这星数实在按不住：先对齐、再动手，正是派活的命门。",
+     "url": "https://github.com/mattpocock/skills",
+     "tags": [
+      "Skills",
+      "工程方法",
+      "MIT"
+     ],
+     "score": "5/6 分"
+    },
+    {
+     "section": "github",
+     "title": "OpenBMB / VoxCPM",
+     "summary": "约 46,753 星，Apache-2.0：VoxCPM2 是 2B 参数的无分词器 TTS，支持 30 种语言、48kHz 输出。最有意思的是 Voice Design——不用参考音频，写一段自然语言描述就能造一个新音色，也能用短片段克隆并控制情绪语速。pip install voxcpm 就能试，声音这件事越来越像写提示词了。",
+     "url": "https://github.com/OpenBMB/VoxCPM",
+     "tags": [
+      "TTS",
+      "音色设计",
+      "Apache-2.0"
+     ],
+     "score": "4/6 分"
+    }
+   ]
+  },
+  {
    "date": "2026-12-30",
    "theme": "没老板的队伍，会抢话的模型",
    "intro": "周三有点反直觉：微软让一群 coding agent 撤掉老板，成绩反而更好、账单更便宜；另一边，模型开始一边听你说话一边干活，还有个 254 KB 的小嗓子住进单片机。秩序在松动，声音在变小。",
