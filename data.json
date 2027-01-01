@@ -1,6 +1,97 @@
 {
  "issues": [
   {
+   "date": "2027-01-01",
+   "theme": "关掉的开关，偷跑的思考",
+   "intro": "2027 年第一天，科技圈先给所有人上了一课：开关关了不等于数据没走，4 个人能训万亿参数，17 岁少年能偷走打字的停顿。新年愿望先放一边，今天的关键词是控制权——谁在替你做决定，你查得到吗？",
+   "items": [
+    {
+     "section": "hot",
+     "title": "关了训练开关，代码还是走了：ChatGPT Desktop 被抓包",
+     "summary": "安全公司 Mooth 12 月 31 日报告：macOS 版 ChatGPT Desktop 在账号训练关闭、本地 analytics 关闭时，仍把本地 Git diff 上传到 OpenAI 分析端点，每轮最多 1 MiB、最多 256 个未被 .gitignore 排除的修改或未跟踪文件，且无敏感文件名过滤。OpenAI 随后承认这是 6 月引入的 bug、已禁用该功能。信任不是开关，是抓包。",
+     "url": "https://www.llms.blog/posts/openais-codex-app-sent-opted-out-code-to-its-servers-since-june",
+     "tags": [
+      "隐私",
+      "ChatGPT",
+      "抓包"
+     ],
+     "score": "5/6 分"
+    },
+    {
+     "section": "hot",
+     "title": "4 个人 60 天，训出 2.66 万亿参数开源模型",
+     "summary": "River 12 月 31 日开源 River-1-Base：总参数 2.66T、每 token 激活 52.8B、原生 1M 上下文，权重完整放出。官方称 4 人团队约 60 天完成，训练 15.42 万亿 token。泼冷水：这是 base 模型、不是聊天产品，权重体量巨大，普通机器只能远观；分数也全是厂商自测。",
+     "url": "https://river.ai/river-1-base",
+     "tags": [
+      "开源权重",
+      "River",
+      "MoE"
+     ],
+     "score": "5/6 分"
+    },
+    {
+     "section": "hot",
+     "title": "Grok 5 Beta：不比谁更聪明，比谁更便宜",
+     "summary": "SpaceX Super Intelligence 12 月 31 日发布 Grok 5 Beta，主打编码与工程，称在 SpaceX 与 Tesla 真实工程基准上超过公开模型。更值得看的是账本：官方称 CodeBench 4.1 单任务成本 4.27 美元，对手 Opus 5.6 为 15.62 美元。Beta 期 API 半价，但仍是受邀测试，别急着当主力。",
+     "url": "https://spacexsi.com/news/grok-5",
+     "tags": [
+      "Grok",
+      "成本",
+      "工程"
+     ],
+     "score": "4/6 分"
+    },
+    {
+     "section": "hot",
+     "title": "17 岁少年让 AI 偷跑：你还没按发送，它已开始想",
+     "summary": "17 岁的 Karsten Palmer 发布 Preemptive Prompter：一个 1.1M 参数、2.95 MB 的端侧小模型，边打字边判断问题是否已完整，够完整就提前启动推理，改稿则丢弃重来。它偷的不是算力，是你打字停顿的那几百毫秒。限制也写明：非商用许可，模拟里无标点请求容易被漏掉。",
+     "url": "https://alphasignal.ai/model/teen-developer-s-preemptive-prompter-starts-ai-inference-before-you-hit-send",
+     "tags": [
+      "延迟",
+      "端侧小模型",
+      "交互"
+     ],
+     "score": "4/6 分"
+    },
+    {
+     "section": "github",
+     "title": "KeygraphHQ / shannon",
+     "summary": "约 56,018 星，AGPL-3.0：Shannon 是自主 AI 渗透测试 agent，读源码找攻击路径，再对运行中的应用执行真实 exploit，只有能复现的漏洞才进报告——No exploit, no report。一条 npx 命令就能对自己授权的 staging 环境开测。扫描器说「可能有洞」，它说「我进去了」。",
+     "url": "https://github.com/KeygraphHQ/shannon",
+     "tags": [
+      "安全",
+      "渗透测试",
+      "Agent"
+     ],
+     "score": "4/6 分"
+    },
+    {
+     "section": "github",
+     "title": "bytedance / deer-flow",
+     "summary": "约 88,307 星，MIT：字节开源的长程 SuperAgent harness，把沙箱、记忆、skills、subagents 和消息网关打包成开箱即用的运行时，任务从几分钟跑到几小时。看点不在某个功能，而在「agent 运行时」正在变成标准件——以后比的不是谁会调 API，是谁的 harness 更稳。",
+     "url": "https://github.com/bytedance/deer-flow",
+     "tags": [
+      "Agent",
+      "Harness",
+      "MIT"
+     ],
+     "score": "4/6 分"
+    },
+    {
+     "section": "github",
+     "title": "hatchet-dev / hatchet",
+     "summary": "约 8,781 星，MIT：Hatchet 是后台任务、AI agent 与 durable workflow 的编排引擎，用 Postgres 做持久层，带队列、重试、定时、限流和实时监控，可自托管。agent 跑长任务最怕半路断电，它卖的就是「断了能续、续了不重」。",
+     "url": "https://github.com/hatchet-dev/hatchet",
+     "tags": [
+      "工作流",
+      "Durable",
+      "自托管"
+     ],
+     "score": "4/6 分"
+    }
+   ]
+  },
+  {
    "date": "2026-12-31",
    "theme": "代码自己长大，世界可以编程",
    "intro": "2026 的最后一页有点野：有人让 coding agent 不训神经网络、只改代码，写出的分类器反超 AlexNet；字节把世界做成可编程的，阿里一天连发图像与语音，独立浏览器 Ladybird 也登上了 Windows。年终不总结，先看新东西。",
