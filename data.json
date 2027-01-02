@@ -1,6 +1,97 @@
 {
  "issues": [
   {
+   "date": "2027-01-02",
+   "theme": "小到 18K，大到一万九千页",
+   "intro": "今天的科技圈在比尺子：一头是 18 KiB 的纯 C 代码听懂人声，一头是 19,125 页数学手稿宣称攻下大黎曼假设；中间还有能改一角的 3D 模型，和边听边说的全双工语音。大小都不是本事，能被验证才是。",
+   "items": [
+    {
+     "section": "hot",
+     "title": "TRELLIS.3：3D 生成学会只改一角，不推倒重来",
+     "summary": "微软等机构发布 TRELLIS.3：3.88B 参数、不用 3D VAE，最高生成 2048³ 几何，同一套权重能做整体生成、局部编辑、表面细化和拆件。人类偏好评测中它在 700 次对比里赢了 599 次。泼冷水：预训练权重还没放出、仍待审批，今天只能看论文和代码，跑不起来。",
+     "url": "https://stackfutures.com/blog/microsoft-trellis-3-3d-generation-3-88b-params-wins-599-of-700-human-comparisons-weights-not-released-jan-2027/",
+     "tags": [
+      "3D",
+      "Agent",
+      "局部编辑"
+     ],
+     "score": "5/6 分"
+    },
+    {
+     "section": "hot",
+     "title": "19,125 页手稿砸向大黎曼假设：先别急着封神",
+     "summary": "OpenAI 12 月 31 日往公开数学仓库新增 55 篇手稿，其中「算术张量曲线」系列 39 篇、共 19,125 页，宣称证明大黎曼假设等结果。OpenAI 自己定性为未经打磨的原始研究数据，尚无独立审计或同行评审。页数是真的，结论还得等数学界慢慢验——这是今天最壮观的一张待验支票。",
+     "url": "https://kivorent.news/stories/openai-navier-stokes-grand-riemann-new-years-eve-math",
+     "tags": [
+      "数学",
+      "未验证",
+      "手稿"
+     ],
+     "score": "4/6 分"
+    },
+    {
+     "section": "hot",
+     "title": "蚂蚁 LLaDA3.0-Live 开源：边听边说，还能接活",
+     "summary": "蚂蚁 inclusionAI 开源全双工语音模型 LLaDA3.0-Live，Apache 2.0：总参数 7.9B、每 token 激活 1.3B，每 400ms 听一段新声音、Talker 以 80ms 帧流式说话，能分辨真打断和附和，还能把任务交给后台 agent。团队自报全双工对话评测 94.3 分。权重已上 Hugging Face，今天就能拉下来试。",
+     "url": "https://growthengineer.ai/news/ant-group-open-sources-llada3-0-live-full-duplex-voice-model",
+     "tags": [
+      "全双工",
+      "语音",
+      "开源"
+     ],
+     "score": "5/6 分"
+    },
+    {
+     "section": "hot",
+     "title": "18 KiB 纯 C 听懂人声：没有神经网络",
+     "summary": "code-vad 用 1,532 行独立 C99 做流式语音活动检测，剥离后仅 17.9 KiB，没有神经网络和运行时，单核跑出 801 倍实时。全部学习状态只有 857 个高斯参数、共 1.29 KiB。真实场景精度仍输神经模型，但它证明了一件事：很多「必须上 AI」的环节，先问问统计学行不行。",
+     "url": "https://arxiv.org/abs/2612.49265",
+     "tags": [
+      "C99",
+      "语音检测",
+      "极简"
+     ],
+     "score": "4/6 分"
+    },
+    {
+     "section": "github",
+     "title": "AlexsJones / llmfit",
+     "summary": "约 42,460 星：一条命令先看你的 CPU、内存和显卡，再从数百个模型里排出哪些真能在本机跑顺，估内存占用和速度。本地模型最浪费时间的不是推理，是下错量化版本；它把选型算术提前做完。",
+     "url": "https://github.com/AlexsJones/llmfit",
+     "tags": [
+      "本地模型",
+      "选型",
+      "终端"
+     ],
+     "score": "4/6 分"
+    },
+    {
+     "section": "github",
+     "title": "t8y2 / motty",
+     "summary": "约 6,541 星，Apache 2.0：Go 写的原生桌面 SSH 客户端，终端、SFTP、端口转发、VNC/RDP、AI 助手和 MCP 挤在一个窗口里，没有 Electron、没有 webview。MCP 默认关闭、只听本机回环，让外部 agent 能操作你已信任的主机。",
+     "url": "https://github.com/t8y2/motty",
+     "tags": [
+      "SSH",
+      "MCP",
+      "原生"
+     ],
+     "score": "4/6 分"
+    },
+    {
+     "section": "github",
+     "title": "huggingface / speech-to-speech",
+     "summary": "约 14,608 星、单日涨约 276 星，Apache 2.0：用开源模型拼一条低延迟语音 agent 管线，VAD、语音识别、语言模型、语音合成模块化串联，整套跑在自己电脑上。和今天的全双工模型对照看，恰好是「级联管线 vs 原生全双工」两种路线。",
+     "url": "https://github.com/huggingface/speech-to-speech",
+     "tags": [
+      "语音Agent",
+      "开源",
+      "本地"
+     ],
+     "score": "4/6 分"
+    }
+   ]
+  },
+  {
    "date": "2027-01-01",
    "theme": "关掉的开关，偷跑的思考",
    "intro": "2027 年第一天，科技圈先给所有人上了一课：开关关了不等于数据没走，4 个人能训万亿参数，17 岁少年能偷走打字的停顿。新年愿望先放一边，今天的关键词是控制权——谁在替你做决定，你查得到吗？",
